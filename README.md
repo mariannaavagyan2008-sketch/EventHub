@@ -1,17 +1,30 @@
 # eventhub_pro
 
-A new Flutter project.
+# EventHub
 
-## Getting Started
+Միջոցառումների որոնման, դիտման, պահպանման և ավելացման համար նախատեսված մոբայլ հավելված՝ ստեղծված Flutter և Dart տեխնոլոգիաներով։
 
-This project is a starting point for a Flutter application.
+## Հիմնական հնարավորություններ
 
-A few resources to get you started if this is your first Flutter project:
+- **Splash Screen** — Հավելվածի մեկնարկային էկրան։
+- **Events (Գլխավոր էկրան)** — Միջոցառումների ցանկ՝ ըստ կատեգորիաների ֆիլտրման հնարավորությամբ (`All`, `Seminar`, `Exhibition`)։
+- **Search** — Միջոցառումների որոնում ըստ անվանման։
+- **Saved** — Սրտիկով նշված և պահպանված միջոցառումների ցանկ։
+- **Event Details** — Ընտրված միջոցառման մանրամասն նկարագրություն, ամսաթիվ և վայր։
+- **Add Event** — Նոր միջոցառում ավելացնելու ձև (`Cancel` կոճակով հետ վերադառնալու հնարավորությամբ)։
+- **Profile** — Օգտատիրոջ պրոֆիլի և կարգավորումների բաժին։
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Նախագծի կառուցվածք
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```text
+lib/
+├── main.dart               # Ծրագրի մեկնարկային կետ   -- Մարիաննա
+├── data.dart               # Գույներ, նկարներ և կեղծ տվյալներ (mock data) -- Նարե
+├── splash_page.dart        # Մեկնարկային էկրան -- Մարիաննա
+├── main_shell.dart         # Ներքևի նավիգացիոն վահանակ (BottomNavigationBar) -- Մարիաննա
+├── events_page.dart        # Միջոցառումների ցանկ և ֆիլտրեր -- Վազգեն
+├── search_page.dart        # Որոնման էկրան -- Նարե
+├── saved_page.dart         # Պահպանված միջոցառումներ -- Ամիր Ալի
+├── profile_page.dart       # Օգտատիրոջ պրոֆիլ -- Նարե
+├── event_detail_page.dart  # Միջոցառման մանրամասներ  -- Վազգեն
+└── add_event_page.dart     # Նոր միջոցառման ավելացում -- Ամիր Ալի
